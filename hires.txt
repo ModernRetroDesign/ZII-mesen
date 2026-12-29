@@ -1,7 +1,7 @@
 <ver>109
 <scale>2
 
-<patch>Revamp.ips,BEDE771680B3C21F911088FCAF5A1948736B9DCD
+<patch>Revamp.ips,35C372C7513EC3F3EECEFFE84367C8625D4AF0FA
 <img>blank.png
 
 <img>Characters/hero_CastMagic.png
@@ -199,111 +199,134 @@
 <options>automaticFallbackTiles
 
 #Music
-<bgm>0,128,Music/intro.ogg
-<bgm>0,129,Music/town/1.ogg
-<bgm>0,130,Music/town/2.ogg
-<bgm>0,131,Music/town/3.ogg
-<bgm>0,132,Music/town/4.ogg
-<bgm>0,133,Music/town/5.ogg
-<bgm>0,134,Music/town/6.ogg
-<bgm>0,135,Music/town/7.ogg
-<bgm>0,136,Music/town/8.ogg
-<bgm>0,144,Music/temple/1.ogg
-<bgm>0,145,Music/temple/2.ogg
-<bgm>0,146,Music/temple/3.ogg
-<bgm>0,147,Music/temple/4.ogg
-<bgm>0,148,Music/temple/5.ogg
-<bgm>0,149,Music/temple/6.ogg
-<bgm>0,150,Music/temple/7.ogg
-<bgm>0,151,Music/town/1-wiseman.ogg
-<bgm>0,152,Music/town/2-wiseman.ogg
-<bgm>0,153,Music/town/3-wiseman.ogg
-<bgm>0,154,Music/town/4-wiseman.ogg
-<bgm>0,155,Music/town/5-wiseman.ogg
-<bgm>0,156,Music/town/6-wiseman.ogg
-<bgm>0,157,Music/town/7-wiseman.ogg
-<bgm>0,158,Music/town/8-wiseman.ogg
-<bgm>0,159,Music/town/4-trainer.ogg
-<bgm>0,160,Music/temple/1-boss.ogg
-<bgm>0,161,Music/temple/2-boss.ogg
-<bgm>0,162,Music/temple/3-boss.ogg
-<bgm>0,163,Music/temple/4-boss.ogg
-<bgm>0,164,Music/temple/5-boss.ogg
-<bgm>0,165,Music/temple/6-boss.ogg
-<bgm>0,166,Music/temple/7-boss.ogg
-<bgm>0,167,Music/town/6-trainer.ogg
+<bgm>0,128,Music/title.ogg
+<bgm>0,129,Music/town1.ogg
+<bgm>0,130,Music/town2.ogg
+<bgm>0,131,Music/town3.ogg
+<bgm>0,132,Music/town4.ogg
+<bgm>0,133,Music/town5.ogg
+<bgm>0,134,Music/town6.ogg
+<bgm>0,135,Music/town7.ogg
+<bgm>0,136,Music/town8.ogg
+<bgm>0,144,Music/temple1.ogg
+<bgm>0,145,Music/temple2.ogg
+<bgm>0,146,Music/temple3.ogg
+<bgm>0,147,Music/temple4.ogg
+<bgm>0,148,Music/temple5.ogg
+<bgm>0,149,Music/temple6.ogg
+<bgm>0,150,Music/temple7.ogg
+<bgm>0,151,Music/town1-wiseman.ogg
+<bgm>0,152,Music/town2-wiseman.ogg
+<bgm>0,153,Music/town3-wiseman.ogg
+<bgm>0,154,Music/town4-wiseman.ogg
+<bgm>0,155,Music/town5-wiseman.ogg
+<bgm>0,156,Music/town6-wiseman.ogg
+<bgm>0,157,Music/town7-wiseman.ogg
+<bgm>0,158,Music/town8-wiseman.ogg
+<bgm>0,159,Music/town4-trainer.ogg
+<bgm>0,160,Music/temple1-boss.ogg
+<bgm>0,161,Music/temple2-boss.ogg
+<bgm>0,162,Music/temple3-boss.ogg
+<bgm>0,163,Music/temple4-boss.ogg
+<bgm>0,164,Music/temple5-boss.ogg
+<bgm>0,165,Music/temple6-boss.ogg
+<bgm>0,166,Music/temple7-boss.ogg
+<bgm>0,167,Music/town6-trainer.ogg
 <bgm>0,168,Music/field-fanfare.ogg
 <bgm>0,169,Music/town-fanfare.ogg
-<bgm>0,170,Music/palace-fanfare.ogg
-<bgm>0,171,Music/great-palace-fanfare.ogg
+<bgm>0,170,Music/temple-fanfare.ogg
+<bgm>0,171,Music/temple7-fanfare.ogg
 <bgm>0,172,Music/crystal.ogg
 <bgm>0,173,Music/courage.ogg
-<bgm>0,174,Music/shadow.ogg
+<bgm>0,174,Music/finalbattle.ogg
 <bgm>0,175,Music/ending.ogg
-<bgm>0,176,Music/overworld/02.ogg
-<bgm>0,177,Music/overworld/21.ogg
-<bgm>0,178,Music/overworld/04.ogg
-<bgm>0,179,Music/overworld/41.ogg
-<bgm>0,180,Music/north-castle.ogg
-<bgm>0,181,Music/town/1-indoor.ogg
-<bgm>0,182,Music/town/2-indoor.ogg
-<bgm>0,183,Music/town/3-indoor.ogg
-<bgm>0,184,Music/town/4-indoor.ogg
-<bgm>0,185,Music/town/5-indoor.ogg
-<bgm>0,186,Music/town/6-indoor.ogg
-<bgm>0,187,Music/town/7-indoor.ogg
-<bgm>0,188,Music/town/8-indoor.ogg
+<bgm>0,176,Music/west-overworld.ogg
+<bgm>0,177,Music/death-overworld.ogg
+<bgm>0,178,Music/east-overworld.ogg
+<bgm>0,179,Music/maze-overworld.ogg
+<bgm>0,181,Music/town1-indoor.ogg
+<bgm>0,182,Music/town2-indoor.ogg
+<bgm>0,183,Music/town3-indoor.ogg
+<bgm>0,184,Music/town4-indoor.ogg
+<bgm>0,185,Music/town5-indoor.ogg
+<bgm>0,186,Music/town6-indoor.ogg
+<bgm>0,187,Music/town7-indoor.ogg
+<bgm>0,188,Music/town8-indoor.ogg
 <bgm>0,189,Music/credits.ogg
-<bgm>1,192,Music/fixed/02.ogg
-<bgm>1,193,Music/dark-cave/02.ogg
-<bgm>1,195,Music/bridge/02.ogg
-<bgm>1,196,Music/desert/02.ogg
-<bgm>1,197,Music/grass/02.ogg
-<bgm>1,198,Music/forest/02.ogg
-<bgm>1,199,Music/swamp/02.ogg
-<bgm>1,200,Music/graveyard/02.ogg
-<bgm>1,201,Music/road/02.ogg
-<bgm>1,202,Music/lava/02.ogg
-<bgm>1,205,Music/water/02.ogg
-<bgm>1,208,Music/cave/02.ogg
-<bgm>2,192,Music/fixed/21.ogg
-<bgm>2,193,Music/dark-cave/21.ogg
-<bgm>2,195,Music/bridge/21.ogg
-<bgm>2,196,Music/desert/21.ogg
-<bgm>2,197,Music/grass/21.ogg
-<bgm>2,198,Music/forest/21.ogg
-<bgm>2,199,Music/swamp/21.ogg
-<bgm>2,200,Music/graveyard/21.ogg
-<bgm>2,201,Music/road/21.ogg
-<bgm>2,202,Music/lava/21.ogg
-<bgm>2,205,Music/water/21.ogg
-<bgm>2,208,Music/cave/21.ogg
-<bgm>3,192,Music/fixed/04.ogg
-<bgm>3,193,Music/dark-cave/04.ogg
-<bgm>3,195,Music/bridge/04.ogg
-<bgm>3,196,Music/desert/04.ogg
-<bgm>3,197,Music/grass/04.ogg
-<bgm>3,198,Music/forest/04.ogg
-<bgm>3,199,Music/swamp/04.ogg
-<bgm>3,200,Music/graveyard/04.ogg
-<bgm>3,201,Music/road/04.ogg
-<bgm>3,202,Music/lava/04.ogg
-<bgm>3,205,Music/water/04.ogg
-<bgm>3,208,Music/cave/04.ogg
-<bgm>4,192,Music/fixed/41.ogg
-<bgm>4,193,Music/dark-cave/41.ogg
-<bgm>4,195,Music/bridge/41.ogg
-<bgm>4,196,Music/desert/41.ogg
-<bgm>4,197,Music/grass/41.ogg
-<bgm>4,198,Music/forest/41.ogg
-<bgm>4,199,Music/swamp/41.ogg
-<bgm>4,200,Music/graveyard/41.ogg
-<bgm>4,201,Music/road/41.ogg
-<bgm>4,202,Music/lava/41.ogg
-<bgm>4,205,Music/water/41.ogg
-<bgm>4,208,Music/cave/41.ogg
+<bgm>0,192,Music/temple1-resume.ogg
+<bgm>0,193,Music/temple2-resume.ogg
+<bgm>0,194,Music/temple3-resume.ogg
+<bgm>0,195,Music/temple4-resume.ogg
+<bgm>0,196,Music/temple5-resume.ogg
+<bgm>0,197,Music/temple6-resume.ogg
+<bgm>0,198,Music/temple7-resume.ogg
+<bgm>0,200,Music/town1-resume.ogg
+<bgm>0,201,Music/town2-resume.ogg
+<bgm>0,202,Music/town3-resume.ogg
+<bgm>0,203,Music/town4-resume.ogg
+<bgm>0,204,Music/town5-resume.ogg
+<bgm>0,205,Music/town6-resume.ogg
+<bgm>0,206,Music/town7-resume.ogg
+<bgm>0,208,Music/west-resume.ogg
+<bgm>0,209,Music/death-resume.ogg
+<bgm>0,210,Music/east-resume.ogg
+<bgm>0,211,Music/maze-resume.ogg
+<bgm>1,192,Music/west-unknown.ogg
+<bgm>1,193,Music/west-cave-dark.ogg
+<bgm>1,195,Music/west-bridge.ogg
+<bgm>1,196,Music/west-desert.ogg
+<bgm>1,197,Music/west-grass.ogg
+<bgm>1,198,Music/west-forest.ogg
+<bgm>1,199,Music/west-swamp.ogg
+<bgm>1,200,Music/west-graveyard.ogg
+<bgm>1,201,Music/west-road.ogg
+<bgm>1,202,Music/west-lava.ogg
+<bgm>1,205,Music/west-water.ogg
+<bgm>1,208,Music/west-cave.ogg
+<bgm>2,192,Music/death-unknown.ogg
+<bgm>2,193,Music/death-cave-dark.ogg
+<bgm>2,195,Music/death-bridge.ogg
+<bgm>2,196,Music/death-desert.ogg
+<bgm>2,197,Music/death-grass.ogg
+<bgm>2,198,Music/death-forest.ogg
+<bgm>2,199,Music/death-swamp.ogg
+<bgm>2,200,Music/death-graveyard.ogg
+<bgm>2,201,Music/death-road.ogg
+<bgm>2,202,Music/death-lava.ogg
+<bgm>2,205,Music/death-water.ogg
+<bgm>2,208,Music/death-cave.ogg
+<bgm>3,192,Music/east-unkown.ogg
+<bgm>3,193,Music/east-cave-dark.ogg
+<bgm>3,195,Music/east-bridge.ogg
+<bgm>3,196,Music/east-desert.ogg
+<bgm>3,197,Music/east-grass.ogg
+<bgm>3,198,Music/east-forest.ogg
+<bgm>3,199,Music/east-swamp.ogg
+<bgm>3,200,Music/east-graveyard.ogg
+<bgm>3,201,Music/east-road.ogg
+<bgm>3,202,Music/east-lava.ogg
+<bgm>3,205,Music/east-water.ogg
+<bgm>3,208,Music/east-cave.ogg
+<bgm>4,192,Music/maze-unkown.ogg
+<bgm>4,193,Music/maze-cave-dark.ogg
+<bgm>4,195,Music/maze-bridge.ogg
+<bgm>4,196,Music/maze-desert.ogg
+<bgm>4,197,Music/maze-grass.ogg
+<bgm>4,198,Music/maze-forest.ogg
+<bgm>4,199,Music/maze-swamp.ogg
+<bgm>4,200,Music/maze-graveyard.ogg
+<bgm>4,201,Music/maze-road.ogg
+<bgm>4,202,Music/maze-lava.ogg
+<bgm>4,205,Music/maze-water.ogg
+<bgm>4,208,Music/maze-cave.ogg
 
 #SoundFX
+<sfx>233,1,SoundEffects/E9-01.ogg
+<sfx>233,2,SoundEffects/E9-02.ogg
+<sfx>235,4,SoundEffects/EB-04.ogg
+<sfx>235,1,SoundEffects/EB-01.ogg
+<sfx>235,2,SoundEffects/EB-02.ogg
+<sfx>235,8,SoundEffects/EB-08.ogg
 <sfx>236,1,SoundEffects/EC-01.ogg
 <sfx>236,2,SoundEffects/EC-02.ogg
 <sfx>236,4,SoundEffects/EC-04.ogg
@@ -345,6 +368,7 @@
 <sfx>239,128,SoundEffects/EF-80.ogg
 <sfx>239,192,SoundEffects/EF-C0.ogg
 
+
 #Master Layer List
 #---- Draws over all sprites ----
 #39 - Loading Screens & Overworld Pause & DialogBox & Keys & Inventory Pointer
@@ -358,15 +382,38 @@
 #31 - Forground Layer (Weather) & Inventory Items
 #30 - Forground Layer (Liquids/Elevator) & Inventory Screen
 #---- Draws under sprites ----
+#29 - (free to use)
+#28 - (free to use)
+#27 - (free to use)
+#26 - (free to use)
+#25 - (free to use)
+#24 - (free to use)
+#23 - (free to use)
+#22 - (free to use)
 #21 - Object Layer
 #20 - Level Layer
+#---- Draws ?????? ----
+#19 - (free to use)
+#18 - (free to use)
+#17 - (free to use)
+#16 - (free to use)
+#15 - (free to use)
+#14 - (free to use)
+#13 - (free to use)
+#12 - (free to use)
+#11 - (free to use)
+#10 - (free to use)
 #---- Draws behind level ----
+#9 - (free to use)
+#8 - (free to use)
 #7 - Background Object Layer
 #6 - Background Layer
-#2 - AreaName & Minimap
-#1 - Version (temp)
+#5 - (free to use)
+#4 - (free to use)
+#3 - (free to use)
+#2 - (free to use)
+#1 - (free to use)
 
-<background>Version.png,1,0,0,1,0,0
 #<background>Safe_area_overlay.png,1,0,0,39,0,0
 
 #sppalette-fix(temp)
@@ -2689,8 +2736,8 @@
 [!HUD&OverworldPause&!FluteMusic]<background>HUD/Paused.png,1,0,0,39
 
 #OverworldBorder
-[!HUD&LOCATION_02]<background>Overworld/WorldBorder.png,1,0,0,38
-[!HUD&LOCATION_04]<background>Overworld/WorldBorder.png,1,0,0,38
+#[!HUD&LOCATION_02]<background>Overworld/WorldBorder.png,1,0,0,38
+#[!HUD&LOCATION_04]<background>Overworld/WorldBorder.png,1,0,0,38
 
 #[HUD&GamePaused&DialogBox]<background>DialogBox.png,1,0,0,38
 
@@ -30954,9 +31001,6 @@
 #LevelData
 #StartingCastle
 #{
-#Name
-[LOCATION_02&MAP_00]<background>MiniMap/Temple0.png,1,1,1,2,0,0
-
 [LOCATION_02&!SubZone&MAP_00&!LifeScreen]<background>Levels/Temple/0-Start/02-00.png,1,1,1,20,0,0
 [LOCATION_02&!SubZone&MAP_00&!LifeScreen&MAP_SLICE_2]<background>Levels/Temple/0-Start/02-00.png,1,1,1,21,512,0
 #Sage
@@ -30982,13 +31026,6 @@
 
 #Town1
 #{
-#Name
-[LOCATION_06&MAP_01]<background>MiniMap/Town1.png,1,1,1,2,0,0
-[LOCATION_06&MAP_02]<background>MiniMap/Town1.png,1,1,1,2,0,0
-[LOCATION_06&MAP_1C]<background>MiniMap/Town1.png,1,1,1,2,0,0
-[LOCATION_06&MAP_24]<background>MiniMap/Town1.png,1,1,1,2,0,0
-[LOCATION_06&MAP_30]<background>MiniMap/Town1.png,1,1,1,2,0,0
-
 #Outside
 [LOCATION_06&MAP_01&MAP_SLICE_0&!MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/1.png,1,1,1,20,0,0
 [LOCATION_06&MAP_01&!MAP_SLICE_0&MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/1.png,1,1,1,20,0,0
@@ -31024,13 +31061,6 @@
 
 #Town2
 #{
-#Name
-[LOCATION_06&MAP_04]<background>MiniMap/Town2.png,1,1,1,2,0,0
-[LOCATION_06&MAP_05]<background>MiniMap/Town2.png,1,1,1,2,0,0
-[LOCATION_06&MAP_1D]<background>MiniMap/Town2.png,1,1,1,2,0,0
-[LOCATION_06&MAP_25]<background>MiniMap/Town2.png,1,1,1,2,0,0
-[LOCATION_06&MAP_31]<background>MiniMap/Town2.png,1,1,1,2,0,0
-
 #Outside
 [LOCATION_06&MAP_04&MAP_SLICE_0&!MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/2.png,1,1,1,20,0,0
 [LOCATION_06&MAP_04&!MAP_SLICE_0&MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/2.png,1,1,1,20,0,0
@@ -31055,14 +31085,6 @@
 
 #Town3 (NeedsWorkWithRooms)
 #{
-#Name
-[LOCATION_06&MAP_06]<background>MiniMap/Town3.png,1,1,1,2,0,0
-[LOCATION_06&MAP_07]<background>MiniMap/Town3.png,1,1,1,2,0,0
-[LOCATION_06&MAP_08]<background>MiniMap/Town3.png,1,1,1,2,0,0
-[LOCATION_06&MAP_1E]<background>MiniMap/Town3.png,1,1,1,2,0,0
-[LOCATION_06&MAP_26]<background>MiniMap/Town3.png,1,1,1,2,0,0
-[LOCATION_06&MAP_32]<background>MiniMap/Town3.png,1,1,1,2,0,0
-
 #Outside
 [LOCATION_06&MAP_06&MAP_SLICE_0&!MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/3.png,1,1,1,20,0,0
 [LOCATION_06&MAP_06&!MAP_SLICE_0&MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/3.png,1,1,1,20,0,0
@@ -31095,17 +31117,6 @@
 
 #Town4
 #{
-#Name
-[LOCATION_06&MAP_09]<background>MiniMap/Town4.png,1,1,1,2,0,0
-[LOCATION_06&MAP_0A]<background>MiniMap/Town4.png,1,1,1,2,0,0
-[LOCATION_06&MAP_0B]<background>MiniMap/Town4.png,1,1,1,2,0,0
-[LOCATION_06&MAP_18]<background>MiniMap/Town4.png,1,1,1,2,0,0
-[LOCATION_06&MAP_1F]<background>MiniMap/Town4.png,1,1,1,2,0,0
-[LOCATION_06&MAP_27]<background>MiniMap/Town4.png,1,1,1,2,0,0
-[LOCATION_06&MAP_2C]<background>MiniMap/Town4.png,1,1,1,2,0,0
-[LOCATION_06&MAP_33]<background>MiniMap/Town4.png,1,1,1,2,0,0
-[LOCATION_06&MAP_38]<background>MiniMap/Town4.png,1,1,1,2,0,0
-
 #Outside
 [LOCATION_06&MAP_09&MAP_SLICE_0&!MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/4.png,1,1,1,20,0,0
 [LOCATION_06&MAP_09&!MAP_SLICE_0&MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/4.png,1,1,1,20,0,0
@@ -31146,14 +31157,6 @@
 
 #Town5
 #{
-#Name
-[LOCATION_06&MAP_0C]<background>MiniMap/Town5.png,1,1,1,2,0,0
-[LOCATION_06&MAP_0D]<background>MiniMap/Town5.png,1,1,1,2,0,0
-[LOCATION_06&MAP_0E]<background>MiniMap/Town5.png,1,1,1,2,0,0
-[LOCATION_06&MAP_20]<background>MiniMap/Town5.png,1,1,1,2,0,0
-[LOCATION_06&MAP_28]<background>MiniMap/Town5.png,1,1,1,2,0,0
-[LOCATION_06&MAP_34]<background>MiniMap/Town5.png,1,1,1,2,0,0
-
 #Outside
 [LOCATION_06&MAP_0C&MAP_SLICE_0&!MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/5.png,1,1,1,20,0,0
 [LOCATION_06&MAP_0C&!MAP_SLICE_0&MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/5.png,1,1,1,20,0,0
@@ -31183,16 +31186,6 @@
 
 #Town6
 #{
-#Name
-[LOCATION_06&MAP_0F]<background>MiniMap/Town6.png,1,1,1,2,0,0
-[LOCATION_06&MAP_10]<background>MiniMap/Town6.png,1,1,1,2,0,0
-[LOCATION_06&MAP_11]<background>MiniMap/Town6.png,1,1,1,2,0,0
-[LOCATION_06&MAP_21]<background>MiniMap/Town6.png,1,1,1,2,0,0
-[LOCATION_06&MAP_29]<background>MiniMap/Town6.png,1,1,1,2,0,0
-[LOCATION_06&MAP_2D]<background>MiniMap/Town6.png,1,1,1,2,0,0
-[LOCATION_06&MAP_35]<background>MiniMap/Town6.png,1,1,1,2,0,0
-[LOCATION_06&MAP_39]<background>MiniMap/Town6.png,1,1,1,2,0,0
-
 #Outside
 [LOCATION_06&MAP_0F&MAP_SLICE_0&!MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/6.png,1,1,1,20,0,0
 [LOCATION_06&MAP_0F&!MAP_SLICE_0&MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/6.png,1,1,1,20,0,0
@@ -31229,16 +31222,6 @@
 
 #Town7 (NeedsMerge)
 #{
-#Name
-[LOCATION_06&MAP_12]<background>MiniMap/Town7.png,1,1,1,2,0,0
-[LOCATION_06&MAP_13]<background>MiniMap/Town7.png,1,1,1,2,0,0
-[LOCATION_06&MAP_14]<background>MiniMap/Town7.png,1,1,1,2,0,0
-[LOCATION_06&MAP_1A]<background>MiniMap/Town7.png,1,1,1,2,0,0
-[LOCATION_06&MAP_2A]<background>MiniMap/Town7.png,1,1,1,2,0,0
-[LOCATION_06&MAP_2E]<background>MiniMap/Town7.png,1,1,1,2,0,0
-[LOCATION_06&MAP_2F]<background>MiniMap/Town7.png,1,1,1,2,0,0
-[LOCATION_06&MAP_3A]<background>MiniMap/Town7.png,1,1,1,2,0,0
-
 #Outside
 [LOCATION_06&MAP_12&MAP_SLICE_0&!MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/7.png,1,1,1,20,0,0
 [LOCATION_06&MAP_12&!MAP_SLICE_0&MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/7.png,1,1,1,20,0,0
@@ -31285,14 +31268,6 @@
 
 #Town8 (NeedsWorkWithRooms)
 #{
-#Name
-[LOCATION_06&MAP_15]<background>MiniMap/Town8.png,1,1,1,2,0,0
-[LOCATION_06&MAP_16]<background>MiniMap/Town8.png,1,1,1,2,0,0
-[LOCATION_06&MAP_17]<background>MiniMap/Town8.png,1,1,1,2,0,0
-[LOCATION_06&MAP_23]<background>MiniMap/Town8.png,1,1,1,2,0,0
-[LOCATION_06&MAP_2B]<background>MiniMap/Town8.png,1,1,1,2,0,0
-[LOCATION_06&MAP_37]<background>MiniMap/Town8.png,1,1,1,2,0,0
-
 [LOCATION_06&MAP_15&MAP_SLICE_0&!MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/8.png,1,1,1,20,0,0
 [LOCATION_06&MAP_15&!MAP_SLICE_0&MAP_SLICE_1&!MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/8.png,1,1,1,20,0,0
 [LOCATION_06&MAP_15&!MAP_SLICE_0&!MAP_SLICE_1&MAP_SLICE_2&!MAP_SLICE_3]<background>Levels/Town/8.png,1,1,1,20,0,480
