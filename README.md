@@ -2,25 +2,18 @@
 
 Coding: Giric
 
-Main Art: HaddianKey
+Main Art: anarkhya
 
-Music Patch: Kurrono
-
-Music: Niskala
-
-Tiled Tools: Lilo-san
-
-Additional Art: Aclectico, Cristata, Jojamart, Hexi\_Eibhin04, Evan.F, Szadi art., Max Deacon VR, Pepeztyle, ChaosMiles07, Jmanvelez, FierceTheBandit, \& Alexander Landgren
+Additional Art: HaddianKey, Aclectico, Cristata, Jojamart, Hexi\_Eibhin04, Evan.F, Szadi art., Max Deacon VR, Pepeztyle, ChaosMiles07, Jmanvelez, FierceTheBandit, \& Alexander Landgren
 
 Retranslation: GlitterBerri
 
 Discord: https://discord.gg/feFCZMUQQm
 
-# Requres latest Mesen 2 development build!
+# Requres latest MesenCE!
 
-[https://github.com/SourMesen/Mesen2](https://github.com/SourMesen/Mesen2#development-builds)
+[https://github.com/nesdev-org/MesenCE](https://github.com/nesdev-org/MesenCE/releases)
 
-Please be sure to use the latest development build and not release version as of now otherwise it may not work correctly!
 
 # Installation instructions
 
@@ -31,8 +24,6 @@ Compatible game is the US version.
 Start Mesen and the game. Click on Tools -> HD Packs (NES) -> Install HD Pack. Select the zip you just downloaded.
 
 A 200% overclock is recommended but not necessary. Set 'Additional scanlines before NMI' to 262. This option is located in Settings -> NES and on the top select Overclocking.
-
-To use replacement music rename Revamp+Music.ips to Revamp.ips and place OGG files in the Music folder. Please insure your songs loop about 3-4 times or are 10 minutes in length, longer for dungeons otherwise the music will stop after it hits the end of the file. This feature is currently incomplete and real looping does not work as of yet. Also be aware songs may not resume after picking up an item or leveling up.
 
 # Important note
 
